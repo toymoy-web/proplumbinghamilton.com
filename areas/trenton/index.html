@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/trenton-oh-plumber-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/trenton-oh-plumber-800.webp 800w, /assets/photos/trenton-oh-plumber-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -153,6 +153,15 @@
   }
  ]
 }</script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -251,6 +260,8 @@
 <p>Trenton operates its own water treatment plant, rated at 3 million gallons per day and drawing from the Great Miami Buried Valley Aquifer. An April 2025 Ohio EPA review of the city's water tower project noted average production of 1.37 million gallons a day against 0.817 million gallons of metered use, a system loss of roughly 33 percent. The city is building a new 1.5 million gallon elevated tank to improve storage and pressure.</p><p>Most of that loss is on the public side, but the lesson applies inside the house too. Leaks hide well, and low pressure has more than one cause. Before assuming it is the city, it is worth ruling out your own plumbing.</p>
 <ul class="checklist"><li>Low pressure at one faucet only: a clogged aerator or cartridge.</li><li>Low pressure everywhere, suddenly: a leak on your service line or a partly closed main valve.</li><li>Low pressure everywhere, gradually over years: corroded galvanized supply pipe.</li><li>Low pressure only at certain times of day: likely the public system.</li></ul>
 </section>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
 <section aria-label="Emergency steps" class="prep-block">
 <h2>Pipe burst or water running in Trenton? Steps before we arrive</h2>
 <div class="prep-grid">
@@ -301,7 +312,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/burst-pipe-repair/">Burst pipe repair</a>.</p>

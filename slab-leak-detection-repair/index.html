@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-slab-leak-detection-repair-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-slab-leak-detection-repair-800.webp 800w, /assets/photos/hamilton-slab-leak-detection-repair-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -181,6 +181,19 @@
   }
  ]
 }</script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -254,7 +267,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Leaks under concrete floors · Hamilton, Ohio</span>
-<h1>Emergency Slab Leak Detection &amp; Repair in Hamilton, OH</h1>
+<h1>Emergency Slab Leak Detection &amp; Repair in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us where you first noticed a warm floor, damp spot or other sign of a leak.</p>
 <p class="lede">Slab leak repair in Hamilton, OH deals with a pipe leaking under a concrete floor. That can be the slab of a ranch house or the basement floor of an older home. It is a separate job from general leak detection because the pipe is buried in or under concrete, which changes how it is found and how it is reached.</p><p class="lede">The first step is always confirming the leak and its location, so the floor is opened in one small spot or not at all. Call (513) 796-9381.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about a slab leak: (513) 796-9381</a>
@@ -277,6 +291,8 @@
 <h2>Slab leaks in a basement city</h2>
 <p>Slab leaks are less common in Hamilton than in cities where most homes sit on a concrete slab. Here, many houses have full basements with supply lines hung from the joists where they are easy to see. That changes where slab leaks actually happen.</p><p>The two most common cases are ranch homes built on a slab, where supply lines run under or through the concrete, and older basements where drain lines run under the floor to the main. A damp patch on a basement floor can be groundwater, a floor drain problem or a buried drain line, and each has a different fix.</p>
 </section>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
 <section class="content-block em-block">
 <span class="em-kicker">Emergency service, day or night.</span>
 <h2>Emergency signs of a slab leak</h2>
@@ -328,7 +344,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/repiping/">Repiping</a>.</p>

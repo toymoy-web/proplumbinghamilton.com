@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-tankless-water-heater-service-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-tankless-water-heater-service-800.webp 800w, /assets/photos/hamilton-tankless-water-heater-service-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -165,6 +165,25 @@
   }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -238,7 +257,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">On-demand water heaters · Hamilton, Ohio</span>
-<h1>Tankless Water Heater Service in Hamilton, OH</h1>
+<h1>Tankless Water Heater Service in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us if you need an install, a flush or help with a unit that stopped working.</p>
 <p class="lede">Tankless water heater service in Hamilton, OH covers the cleaning, repair and troubleshooting of on-demand heaters that warm water only as it flows. They save space and do not run out of hot water, but they are more sensitive to scale, gas supply and venting than a basic tank.</p><p class="lede">We flush and descale heat exchangers, work through error codes, and repair units that go cold mid-shower. Call (513) 796-9381.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about your tankless: (513) 796-9381</a>
@@ -260,6 +280,20 @@
 <section class="content-block">
 <h2>Why tankless heaters need regular flushing</h2>
 <p>Inside a tankless unit, water passes through a narrow heat exchanger that gets very hot very fast. Any hardness minerals left in the water can form scale there, which reduces flow and makes the unit work harder.</p><p>Hamilton's city water is lime-treated at the treatment plants before it reaches taps, which lowers its hardness, but it still carries some minerals. Homes on private wells in the surrounding townships get untreated aquifer water and usually see scale much faster.</p><p>Many manufacturers call for a vinegar or descaling-solution flush about once a year, and more often on well water. The water connections follow the Ohio Plumbing Code, based on the 2021 International Plumbing Code (IPC), while gas venting follows the manufacturer's instructions and the Ohio Mechanical Code.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Calling about a tankless heater?</strong><p class="body-dispatch-text">Tell us if you need a flush, have an error code or are planning an installation.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-h1" aria-labelledby="leadsmart-intake-h1-title">
+<h2 id="leadsmart-intake-h1-title">Tankless installation, repair and flushing</h2>
+<p>For a tankless call, say whether this is a new installation, an error or loss of hot water, or a flush and descale. Have the fuel type and any display code ready. Note if only a distant tap is slow or the heater cuts out during use; those point to different checks.</p>
+<p>Rheem, Rinnai and Navien are examples of labels you might see. Give us the brand and the fuel type if you know them; the name alone does not decide which service fits.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-h3" aria-labelledby="leadsmart-intake-h3-title">
+<h2 id="leadsmart-intake-h3-title">Hot-water recirculation pumps</h2>
+<p>If a far bathroom takes longer than the kitchen to get hot water, report how long you wait and whether the system already has a recirculation pump. Adding, repairing and replacing a pump are different jobs. The heater and return-pipe layout determine which options fit.</p>
+<p>Grundfos and Taco are examples of hot-water recirculation pump brands. If a pump is already installed, mention the brand and where the pump sits when you call.</p>
 </section>
 <section class="content-block">
 <h2>What a service visit includes</h2>
@@ -302,7 +336,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/water-heater-installation-replacement/">Water heater replacement</a>.</p>

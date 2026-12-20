@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-water-heater-repair-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-water-heater-repair-800.webp 800w, /assets/photos/hamilton-water-heater-repair-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -173,6 +173,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -246,7 +265,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Gas and electric water heaters · Hamilton, Ohio</span>
-<h1>Emergency Water Heater Repair in Hamilton, OH</h1>
+<h1>Emergency Water Heater Repair in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us what changed: no hot water, a leak, an error code or uneven temperature.</p>
 <p class="lede">Water heater repair in Hamilton, OH covers anything that stops a tank from making hot water safely. That can be a pilot that will not stay lit, a burned-out electric element, a leaking valve or a tank full of sediment. Most calls are no hot water at all, or water that runs lukewarm and then cold.</p><p class="lede">Many repairs take under an hour. A leak from the tank shell cannot be fixed, and we will say so plainly. The line at (513) 796-9381 is answered 24/7.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">24/7 water heater line: (513) 796-9381</a>
@@ -273,6 +293,18 @@
 <tbody><tr><td>Gas tank, no hot water at all</td><td>Pilot out, bad thermocouple or flame sensor, or a failed gas valve</td><td>Relight and replace the faulty part.</td></tr><tr><td>Electric tank, hot water runs out fast</td><td>One of two heating elements has burned out</td><td>Replace the element and test the thermostat.</td></tr><tr><td>Rumbling or popping while heating</td><td>Sediment layer on the tank bottom</td><td>Flush the tank and check the burner or lower element.</td></tr><tr><td>Water around the base of the tank</td><td>Relief valve, drain valve or fitting leak, or a failed tank</td><td>Replace the valve if that is the source. A leaking tank means replacement.</td></tr><tr><td>Rotten egg smell from hot water only</td><td>Reaction at the anode rod</td><td>Replace the anode, often with a different alloy.</td></tr><tr><td>Rusty or brown hot water</td><td>Anode used up, tank corroding inside</td><td>Inspect the anode and judge the tank's remaining life.</td></tr></tbody>
 </table></div>
 <p>If the water around the tank is coming from the tank body itself, not a valve or fitting, no repair will hold.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has the hot water stopped?</strong><p class="body-dispatch-text">Tell us if the heater leaks, gives an error or only runs cold at certain taps.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-h0" aria-labelledby="leadsmart-intake-h0-title">
+<h2 id="leadsmart-intake-h0-title">Tank water heater symptoms and serviceable parts</h2>
+<p>For gas, electric or hybrid water heater repair, note whether hot water runs out, smells like sulfur, or leaks from the top or bottom of the tank. Say if a pilot light will not stay lit or the tank makes popping or banging noises. For maintenance, ask about flushing to remove sediment. A repair may involve a thermostat, electric element, anode rod, drain or relief valve, gas valve or expansion tank; the plumber needs to check the heater and its setup first.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">What is on the tank label?</h2>
+<p>A. O. Smith, Rheem and Bradford White are examples of tank water heater brands. Mention the brand already installed and whether the tank uses gas or electricity. You do not have to choose a replacement brand before calling.</p>
 </section>
 <section class="content-block em-block">
 <span class="em-kicker">Emergency service, day or night.</span>
@@ -329,7 +361,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/water-heater-installation-replacement/">Water heater replacement</a>.</p>

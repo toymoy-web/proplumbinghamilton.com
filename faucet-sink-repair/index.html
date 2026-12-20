@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-faucet-sink-repair-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-faucet-sink-repair-800.webp 800w, /assets/photos/hamilton-faucet-sink-repair-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -189,6 +189,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -262,7 +281,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Kitchen, bath and laundry faucets · Hamilton, Ohio</span>
-<h1>Emergency Faucet &amp; Sink Repair in Hamilton, OH</h1>
+<h1>Emergency Faucet &amp; Sink Repair in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us which fixture is affected and where you see the leak or loss of flow.</p>
 <p class="lede">Faucet and sink repair in Hamilton, OH fixes drips, leaks under the sink, low flow at one tap, stiff handles and failed shutoff valves, plus installation of new faucets. Most of these jobs are about one worn part.</p><p class="lede">A single drip can waste many gallons a week, and a slow leak inside a cabinet can rot the base before anyone notices. Call (513) 796-9381.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about a faucet or sink: (513) 796-9381</a>
@@ -284,6 +304,24 @@
 <section class="content-block">
 <h2>What usually fails in a faucet</h2>
 <p>Most modern faucets use a cartridge or ceramic disc to control flow. When the cartridge wears, the faucet drips from the spout or leaks around the handle. Older two-handle faucets use rubber washers and seats that wear the same way.</p><p>Low flow at one faucet but not the others usually points to a clogged aerator or cartridge screen. Unscrew the aerator at the tip and rinse it. If mineral or grit is packed inside, that is the problem.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Trying to stop a faucet leak?</strong><p class="body-dispatch-text">Tell us if the water comes from the spout, handle or cabinet below.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-f0" aria-labelledby="leadsmart-intake-f0-title">
+<h2 id="leadsmart-intake-f0-title">Faucet repair, replacement and new sink connections</h2>
+<p>For a kitchen or bathroom faucet repair or replacement, say if the handle is loose, a cartridge leaks or water pressure is low at just that tap. For installation, mention a touchless faucet, pot filler, new utility or laundry sink or standard kitchen or bath fixture. New supply lines can make the job different from a fixture swap.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-f1" aria-labelledby="leadsmart-intake-f1-title">
+<h2 id="leadsmart-intake-f1-title">Outdoor faucet repair and hose bib replacement</h2>
+<p>Call about an outdoor faucet repair, new hose bib or replacement with a frost-free fixture. Tell us whether water leaks at the handle, the hose connection or inside the wall. A frost-free faucet needs enough room behind the wall and suitable pipe access.</p>
+<p>Woodford and SharkBite are examples of outdoor faucet or hose-bib brands. Say whether the leak is at the handle, the hose connection or inside the wall; the leak location helps more than the brand by itself.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">Faucet label and fixture fit</h2>
+<p>Delta and Moen are examples of faucet brands. Say what is already installed and whether you plan to keep or replace the fixture. A name on the trim is not enough to identify a compatible cartridge.</p>
 </section>
 <section class="content-block em-block">
 <span class="em-kicker">Emergency service, day or night.</span>
@@ -340,7 +378,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/garbage-disposal-repair-installation/">Garbage disposal repair</a>.</p>

@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-water-line-repair-replacement-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-water-line-repair-replacement-800.webp 800w, /assets/photos/hamilton-water-line-repair-replacement-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -189,6 +189,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -262,7 +281,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Water service lines and lead replacement · Hamilton, Ohio</span>
-<h1>Emergency Water Line Repair &amp; Replacement in Hamilton, OH</h1>
+<h1>Emergency Water Line Repair &amp; Replacement in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us when the pressure dropped and whether you see wet ground along the water line.</p>
 <p class="lede">Water line repair and replacement in Hamilton, OH deals with the buried pipe that brings city water from the curb stop into your house. It is a different job from repiping, which replaces the pipes inside the walls. When this line leaks, bursts or turns out to be lead, the property owner is typically responsible for the private side.</p><p class="lede">We repair leaks on that line and replace it completely when it is lead, galvanized or failing. Call (513) 796-9381 to talk it through.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about your water line: (513) 796-9381</a>
@@ -287,6 +307,24 @@
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/open-water-meter-box-beside-an-exposed-service-line-56763aca1343.webp" alt="Open water meter box beside an exposed service line" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
 <p>A quick test helps. Turn off every faucet and appliance, note the meter reading, and wait 30 minutes without using water. If it moved, something is leaking. Then close the main shutoff inside the house and check again. If the meter still moves, the leak is on the buried service line rather than inside the house.</p>
 <div class="insight-card">If the meter stops when the inside main is closed, the leak is in the house plumbing, not the service line. Our <a href="/leak-detection/">leak detection service finds leaks</a> inside walls and floors.</div>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-w0" aria-labelledby="leadsmart-intake-w0-title">
+<h2 id="leadsmart-intake-w0-title">Water service line installation or replacement</h2>
+<p>Say whether you need a new water service, have a failed line or need suspected lead material identified. Note where the meter and house shutoff are if known. Trenchless work and open excavation have different access requirements; some work at the meter or public connection may be the utility&#x27;s responsibility.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-w1" aria-labelledby="leadsmart-intake-w1-title">
+<h2 id="leadsmart-intake-w1-title">Water pressure regulator replacement and shutoff valves</h2>
+<p>For a pressure regulator replacement, say whether pressure changed at one fixture or throughout the home. For a new shutoff valve or one that will not close, describe where it sits compared with the meter. A regulator and a shutoff have different jobs; a pressure reading can help the plumber sort them out.</p>
+<p>Watts and Cash Acme are examples of pressure regulator brands. If a regulator is already installed and its label is visible, say what you see and whether the pressure changed at one fixture or everywhere.</p>
 </section>
 <section class="content-block em-block">
 <span class="em-kicker">Emergency service, day or night.</span>
@@ -345,7 +383,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/leak-detection/">Leak detection</a>.</p>

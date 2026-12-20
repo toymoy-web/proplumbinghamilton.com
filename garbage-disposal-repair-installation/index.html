@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-garbage-disposal-repair-installation-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-garbage-disposal-repair-installation-800.webp 800w, /assets/photos/hamilton-garbage-disposal-repair-installation-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -173,6 +173,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}#body-dispatch[data-card-fit]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1.08rem,1.45vw,1.28rem)!important}[data-card-prev]{padding-block-end:.65rem!important;margin-block-end:0!important}[data-card-prev]>:last-child,[data-card-prev]>:last-child>:last-child{margin-block-end:0!important}[data-card-next]{padding-block-start:.65rem!important;margin-block-start:0!important}[data-card-next]>:first-child{margin-block-start:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -246,7 +265,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Jammed, leaking and new disposals · Hamilton, Ohio</span>
-<h1>Garbage Disposal Repair &amp; Installation in Hamilton, OH</h1>
+<h1>Garbage Disposal Repair &amp; Installation in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us if the disposal hums, leaks, will not start or needs replacing.</p>
 <p class="lede">Garbage disposal repair in Hamilton, OH covers units that hum without spinning, trip their reset button, leak under the sink or drain slowly, along with full replacement. Many problems are jams that clear in minutes. Leaks from the unit body usually mean replacement.</p><p class="lede">The disposal also connects to the dishwasher drain and the kitchen line, so a problem at one often shows up at another. Call (513) 796-9381.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about your disposal: (513) 796-9381</a>
@@ -265,12 +285,20 @@
 <section class="sec svc-body">
 <div class="container twocol">
 <article class="content-main">
-<section class="content-block">
+<section class="content-block" data-card-prev>
 <h2>What the symptom tells you</h2>
 <div class="table-wrap"><table class="data">
 <thead><tr><th>Symptom</th><th>Likely cause</th><th>Usual fix</th></tr></thead>
 <tbody><tr><td>Hums, does not spin</td><td>Jammed flywheel</td><td>Free with a hex wrench, remove the object.</td></tr><tr><td>Nothing at all</td><td>Tripped reset or power issue</td><td>Reset button, breaker, switch or outlet check.</td></tr><tr><td>Leaks from the bottom</td><td>Failed internal seal</td><td>Replace the disposal.</td></tr><tr><td>Leaks at the sink flange</td><td>Loose mounting or old plumber's putty</td><td>Reseal the flange.</td></tr><tr><td>Water backs up into the other basin</td><td>Clog below the disposal</td><td>Clear the kitchen drain line.</td></tr></tbody>
 </table></div>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-card-fit><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
+<h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
+<p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
+<p>InSinkErator and Moen are examples of disposal brands. Give the brand if the label is visible and tell us whether the sink backs up while the disposal is off. That can help distinguish the disposal from the drain.</p>
 </section>
 <section class="content-block">
 <h2>What not to put down a disposal</h2>
@@ -318,7 +346,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/faucet-sink-repair/">Faucet and sink repair</a>.</p>

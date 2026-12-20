@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-frozen-pipe-repair-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-frozen-pipe-repair-800.webp 800w, /assets/photos/hamilton-frozen-pipe-repair-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -181,6 +181,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -254,7 +273,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">Frozen and split pipes · Hamilton, Ohio</span>
-<h1>Emergency Frozen Pipe Repair in Hamilton, OH</h1>
+<h1>Emergency Frozen Pipe Repair in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us which fixtures stopped flowing and whether you can already see any leaking water.</p>
 <p class="lede">Frozen pipe repair in Hamilton, OH has two parts: thawing the pipe without damaging it, and finding any split before the ice melts and water starts running. A faucet that gives a trickle or nothing on a single-digit morning almost always means ice in a line near an outside wall.</p><p class="lede">Call (513) 796-9381 as soon as you notice it. The line is answered 24/7, and a pipe that has not split yet is far cheaper to deal with than one that has.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">24/7 frozen pipe line: (513) 796-9381</a>
@@ -276,6 +296,13 @@
 <section class="content-block">
 <h2>How cold does it get, and which pipes freeze first</h2>
 <p>Southwest Ohio winters are mostly mild, which is exactly why frozen pipes catch people off guard. The region's 30-year January average is about 31 degrees, but arctic outbreaks drop far below that. Cincinnati's all-time record low is 25 below zero, set on January 18, 1977, and January 19, 1994 came within one degree of it.</p><p>A pipe freezes when cold air actually reaches it, which can happen on a night that is only moderately cold outside.</p><p>The usual places in Hamilton homes are supply lines on exterior walls behind kitchen sinks, pipes in unheated additions and enclosed porches, lines running through garages, and hose bibs where a hose was left connected. Older houses in the historic districts often have plumbing added to back porches and kitchens long after the house was built, sometimes with little insulation.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
+<h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
+<p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
 </section>
 <section class="content-block em-block">
 <span class="em-kicker">Emergency service, day or night.</span>
@@ -326,7 +353,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/burst-pipe-repair/">Burst pipe repair</a>.</p>

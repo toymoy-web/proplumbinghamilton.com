@@ -24,7 +24,7 @@
 <link href="/assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="image" href="/assets/img/logo.webp" rel="preload" type="image/webp"/>
 <link as="image" fetchpriority="high" href="/assets/photos/hamilton-water-heater-installation-replacement-1600.webp" imagesizes="100vw" imagesrcset="/assets/photos/hamilton-water-heater-installation-replacement-800.webp 800w, /assets/photos/hamilton-water-heater-installation-replacement-1600.webp 1600w" rel="preload"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -165,6 +165,25 @@
     }
   ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -238,7 +257,8 @@
 <div class="container service-hero-grid">
 <div>
 <span class="eyebrow">New tank, heat pump and gas water heaters · Hamilton, Ohio</span>
-<h1>Water Heater Installation &amp; Replacement in Hamilton, OH</h1>
+<h1>Water Heater Installation &amp; Replacement in Hamilton, OH</h1><div class="service-hero-early-call"><a href="tel:+15137969381">Call (513) 796-9381</a></div>
+<p class="service-hero-intake">When you call, tell us whether this is a first install or a replacement, and what fuel is available.</p>
 <p class="lede">Water heater replacement in Hamilton, OH means removing a tank that has failed or aged out. The new one is sized for the household, vented correctly and permitted with the city. It is a different job from repair: the old heater is done, and the decisions are about size, fuel and venting.</p><p class="lede">Most straight swaps are finished in a day. Estimates apply to planned replacements, so you can compare options before the old tank quits. Call (513) 796-9381.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+15137969381">Call about a new heater: (513) 796-9381</a>
@@ -260,6 +280,19 @@
 <section class="content-block">
 <h2>Replacement, not repair: how to tell which you need</h2>
 <p>If a part failed on a younger tank, our <a href="/water-heater-repair/">water heater repair page</a> is the better starting point. Replacement makes sense when the steel tank itself has corroded, when repairs are piling up on an older unit, or when the heater no longer suits the house.</p><p>Tank water heaters commonly last around eight to twelve years. The label's serial number normally carries the build date, and it is the single most useful fact to have when you call.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+15137969381">Call (513) 796-9381</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-h2" aria-labelledby="leadsmart-intake-h2-title">
+<h2 id="leadsmart-intake-h2-title">Tank, heat-pump and relocation questions</h2>
+<p>For a water heater installation or replacement, say if you want a standard tank, hybrid or heat-pump heater and whether the job keeps or relocates the old connections. Space, airflow, power and condensate drainage affect what fits. Check the work needed for the move before ordering equipment.</p>
+<p>Rheem is one example of a heat-pump water heater brand. The existing power supply, room and condensate drainage matter more to the installation than the label.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">What is on the tank label?</h2>
+<p>A. O. Smith, Rheem and Bradford White are examples of tank water heater brands. Mention the brand already installed and whether the tank uses gas or electricity. You do not have to choose a replacement brand before calling.</p>
 </section>
 <section class="content-block">
 <h2>Choosing the size and type for a Hamilton home</h2>
@@ -307,7 +340,7 @@
 <ul class="trust-list">
 <li>Price confirmed before any work starts.</li>
 <li>Phone answered 24/7, holidays included.</li>
-<li>Same-day visits when the schedule allows.</li>
+<li>Visits when the schedule allows.</li>
 <li>Hamilton and nearby Butler County.</li>
 </ul>
 <p class="side-link">Related: <a href="/water-heater-repair/">Water heater repair</a>.</p>
